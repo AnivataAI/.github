@@ -22,9 +22,7 @@ A flat drawing, split into layers, turns its head, blinks and speaks, and its ha
 <a href="https://github.com/AnivataAI/charamove-player"><b>Player</b></a>&ensp;Draws the character and moves it, on the web and in Rust, Swift and Godot<br>
 <a href="https://github.com/AnivataAI/charamove-performance"><b>Performance</b></a>&ensp;Speech, singing, touch and idle behaviour, in the browser
 
-```sh
-pnpm add @charamove/player
-```
+`pnpm add @charamove/player`
 
 <sub>All three are pre-releases, so names and formats may still change.</sub>
 

@@ -22,9 +22,7 @@
 <a href="https://github.com/AnivataAI/charamove-player"><b>Player</b></a>&ensp;把角色画出来，让角色动起来，支持网页、Rust、Swift 和 Godot<br>
 <a href="https://github.com/AnivataAI/charamove-performance"><b>Performance</b></a>&ensp;在浏览器里说话、唱歌、回应触碰，闲着时也有小动作
 
-```sh
-pnpm add @charamove/player
-```
+`pnpm add @charamove/player`
 
 <sub>三个都还是预发布版本，名称和格式可能会变。</sub>
 

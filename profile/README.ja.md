@@ -22,9 +22,7 @@
 <a href="https://github.com/AnivataAI/charamove-player"><b>Player</b></a>&ensp;キャラクターを描画して動かす。Web、Rust、Swift、Godot に対応<br>
 <a href="https://github.com/AnivataAI/charamove-performance"><b>Performance</b></a>&ensp;話す、歌う、タッチに反応する、待っているあいだも動く。ブラウザ用
 
-```sh
-pnpm add @charamove/player
-```
+`pnpm add @charamove/player`
 
 <sub>3 つともプレリリース版です。名前や形式は変わることがあります。</sub>
 
